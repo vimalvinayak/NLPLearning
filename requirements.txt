@@ -1,0 +1,16 @@
+# ---------- Chapter 1: NLP foundations ----------
+pandas
+numpy
+scikit-learn
+nltk
+spacy
+regex
+joblib
+fastapi
+uvicorn
+matplotlib
+seaborn
+requests
+# ---------- Testing ----------
+pytest
+httpx

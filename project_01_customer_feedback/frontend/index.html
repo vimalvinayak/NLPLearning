@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Feedback Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Customer Feedback Analyzer</h1>
+    <p class="subtitle">Paste a customer review to check its sentiment.</p>
+
+    <textarea id="review" rows="5" maxlength="5000"
+              placeholder="e.g. Battery died in two days, very disappointed"></textarea>
+    <button id="analyze-btn">Analyze</button>
+
+    <div id="result" class="result hidden"></div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

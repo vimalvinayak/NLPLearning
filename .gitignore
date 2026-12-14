@@ -1,0 +1,18 @@
+# Course material (downloaded attachments - not ours to publish)
+Chapter-*/
+
+# Python environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets - only .env.example is shared
+.env
+
+# Datasets: third-party downloads (they also hold reviewer names) - each README says how to get them
+**/data/raw/
+**/data/processed/
+
+# Office lock files
+~$*
