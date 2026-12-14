@@ -1,16 +1,16 @@
 # ---------- Chapter 1: NLP foundations ----------
-pandas
-numpy
-scikit-learn
-nltk
-spacy
-regex
-joblib
-fastapi
-uvicorn
-matplotlib
-seaborn
-requests
+pandas==3.1.2
+numpy==2.4.6
+scikit-learn==1.9.1
+nltk==3.10.4
+spacy==3.8.21
+regex==2026.12.10
+joblib==1.6.0
+fastapi==0.168.0
+uvicorn==0.56.0
+matplotlib==3.11.2
+seaborn==0.13.2
+requests==2.34.2
 # ---------- Testing ----------
-pytest
-httpx
+pytest==9.2.0
+httpx==0.29.0

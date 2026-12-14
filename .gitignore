@@ -7,7 +7,7 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Secrets - only .env.example is shared
+# Secrets
 .env
 
 # Datasets: third-party downloads (they also hold reviewer names) - each README says how to get them
