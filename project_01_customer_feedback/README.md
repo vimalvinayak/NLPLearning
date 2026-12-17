@@ -4,6 +4,8 @@ Classifies a customer review as **positive**, **negative** or **neutral**, so co
 reading every review. The project goes end to end: data cleaning, a TF-IDF + Logistic Regression model, a FastAPI
 service, a web page and automated tests, all running locally.
 
+![Demo: positive, negative and a low-confidence review flagged for manual check, plus empty-input validation](demo.gif)
+
 ## Summary
 
 | Item | Value |
@@ -42,6 +44,7 @@ project_01_customer_feedback/
 ├── config.py                  # all paths and settings in one place
 ├── main.py                    # interactive CLI: type a review, get a prediction
 ├── pytest.ini                 # test settings (tests folder, import path)
+├── demo.gif                   # the web page in action (shown above)
 ├── data/
 │   ├── raw/                   # original CSV (not committed)
 │   └── processed/             # cleaned_reviews.csv (generated)
