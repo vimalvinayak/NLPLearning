@@ -90,7 +90,7 @@ The VADER lexicon downloads automatically the first time `preprocess.py` is impo
 
 ### 2. Data
 
-Place the Datafiniti Amazon consumer reviews file (original name `7817_1.csv`, as used in the course video) at:
+Place the Datafiniti Amazon consumer reviews file (original name `7817_1.csv`) at:
 
 ```
 data/raw/amazon_product_reviews.csv
@@ -172,17 +172,16 @@ Confusion matrix (rows = actual, columns = predicted):
 **Reading the result:** accuracy is misleading here. A model that always answers "positive" scores 0.87 on this
 test set. The business metric is **negative recall** (complaints caught): 7 of 20, or 35%.
 
-## Changes from the course reference code
+## Key decisions
 
-| Change | Reason |
+| Decision | Reason |
 |---|---|
-| Used the video's Datafiniti file (1,597 reviews) instead of the guide's Fine Food sample | Follows the trainer's video |
 | Removed duplicate review texts before splitting | With duplicates kept, 39% of test reviews (125 of 320) also appear in training; those are predicted 100% correctly, which inflates accuracy to 0.90. On truly unseen reviews the result matches this version (about 0.84) |
 | TF-IDF fitted inside a `Pipeline` on the training split only | Avoids leaking test vocabulary and IDF weights into training |
 | Punctuation replaced with a space instead of deleted | Deleting it glues words together (`screen.Battery` -> `screenbattery`); apostrophes are removed first so `don't` -> `not` survives |
 | Stratified split | Keeps the 87/10/4 class ratio in both train and test |
 | One cleaning function shared by training and serving, with a test | Prevents train/serve skew |
-| Telegram alert step not implemented | Out of scope; in a company this would be one `notify()` call to Slack, Teams or email |
+| No alert when a complaint arrives | Out of scope; in a company this would be one `notify()` call to Slack, Teams or email |
 
 ## Limitations and next steps
 
