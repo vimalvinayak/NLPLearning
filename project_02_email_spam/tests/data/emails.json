@@ -1,0 +1,28 @@
+{
+  "expected_actions": [
+    {"id": "prize_spam", "action": "quarantine", "text": "Congratulations! You have won a free iPhone. Click here to claim your prize now."},
+    {"id": "meds_spam", "action": "quarantine", "text": "Cheap meds online, no prescription needed, buy viagra today with 80 percent discount."},
+    {"id": "money_spam", "action": "quarantine", "text": "Make money fast working from home, earn 5000 dollars a week guaranteed."},
+    {"id": "offer_spam", "action": "quarantine", "text": "Limited offer!!! Buy now and get 50% discount on all software."},
+    {"id": "card_phishing", "action": "quarantine", "text": "Dear customer, update your card details to avoid account suspension. Click here now."},
+    {"id": "password_phishing", "action": "review", "text": "Your account has been suspended. Verify your password immediately at this link."},
+    {"id": "otp_request", "action": "review", "text": "I need your number, please send me quick, also need OTP"},
+    {"id": "no_words", "action": "review", "text": "!!! 12345"},
+    {"id": "sprint_ham", "action": "inbox", "text": "Hi team, the sprint review is moved to Thursday 3 PM. Please update your Jira tickets before the meeting."},
+    {"id": "invoice_ham", "action": "inbox", "text": "Your CRM invoice for March is attached. Let me know if the seat count looks right."},
+    {"id": "gas_ham", "action": "inbox", "text": "Please check the gas nomination for tomorrow and confirm the meter volumes."},
+    {"id": "bank_holiday_ham", "action": "inbox", "text": "Our bank holiday schedule and team details are attached."}
+  ],
+  "real_mail": [
+    "Hi team, the sprint review is moved to Thursday 3 PM. Please update your Jira tickets before the meeting.",
+    "Your CRM invoice for March is attached. Let me know if the seat count looks right.",
+    "Hey, are we still on for dinner on Saturday? Mom wants to know by tonight.",
+    "Please find the quarterly sales report attached. Revenue grew 12 percent compared to last quarter.",
+    "Reminder: your dentist appointment is tomorrow at 10 am.",
+    "Can you review my pull request before lunch? I fixed the login bug.",
+    "Thanks for the interview today. We will share feedback with you by Friday.",
+    "The client approved the proposal. Let's schedule the kickoff call next week.",
+    "Happy birthday! Hope you have a wonderful day with the family.",
+    "Our newsletter: new features in the dashboard, including dark mode and faster reports."
+  ]
+}
