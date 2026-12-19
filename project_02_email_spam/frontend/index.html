@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Spam Detection</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">✉</span>
+      <div>
+        <h1>Email Spam Detection</h1>
+        <p class="subtitle">TF-IDF + Logistic Regression · rule guard · human review</p>
+      </div>
+    </div>
+    <button id="theme-btn" class="icon-btn" title="Light / dark mode">🌙</button>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="classifier">Classifier</button>
+    <button class="tab" data-tab="inbox">Inbox <span class="count" id="count-inbox">0</span></button>
+    <button class="tab" data-tab="review">Review <span class="count" id="count-review">0</span></button>
+    <button class="tab" data-tab="quarantine">Quarantine <span class="count" id="count-quarantine">0</span></button>
+    <button class="tab" data-tab="overview">Overview</button>
+  </nav>
+
+  <main>
+    <section id="classifier" class="panel">
+      <div class="card">
+        <label for="email-text" class="label">Paste an email</label>
+        <textarea id="email-text" rows="8" maxlength="20000" placeholder="Subject: ..."></textarea>
+        <div class="row">
+          <div class="samples">
+            <span class="muted">Try a sample:</span>
+            <button class="chip-btn" data-sample="spam">Spam</button>
+            <button class="chip-btn" data-sample="ham">Ham</button>
+            <button class="chip-btn" data-sample="phishing">Phishing</button>
+          </div>
+          <div class="actions">
+            <button id="clear-btn" class="btn ghost">Clear</button>
+            <button id="classify-btn" class="btn primary" title="Ctrl+Enter">Classify</button>
+          </div>
+        </div>
+      </div>
+      <div id="result" class="card result" hidden></div>
+    </section>
+
+    <section id="inbox" class="panel" hidden><div class="list" id="list-inbox"></div></section>
+    <section id="review" class="panel" hidden><div class="list" id="list-review"></div></section>
+    <section id="quarantine" class="panel" hidden><div class="list" id="list-quarantine"></div></section>
+
+    <section id="overview" class="panel" hidden>
+      <div class="stats">
+        <div class="stat inbox"><span class="stat-num" id="stat-inbox">0</span><span>Inbox</span></div>
+        <div class="stat review"><span class="stat-num" id="stat-review">0</span><span>Needs review</span></div>
+        <div class="stat quarantine"><span class="stat-num" id="stat-quarantine">0</span><span>Quarantined</span></div>
+        <div class="stat"><span class="stat-num" id="stat-corrections">0</span><span>Human corrections</span></div>
+      </div>
+      <div class="card">
+        <h3>How decisions are made</h3>
+        <ul class="rules">
+          <li><b>Below 50%</b> spam probability → Inbox</li>
+          <li><b>50 – 75%</b> → Review (a human decides)</li>
+          <li><b>75% and above</b> → Quarantine</li>
+          <li>Credential requests (OTP, password, card details) are never delivered unchecked.</li>
+          <li>Every Release / Report spam is saved as a labelled example for the next retrain.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
