@@ -1,0 +1,24 @@
+{
+  "published": [
+    {"category": "automobile", "text": "Mahindra launches new electric SUV with a range of 400 km"},
+    {"category": "automobile", "text": "Nissan recalls thousands of cars over a brake problem"},
+    {"category": "entertainment", "text": "Actress shares first look of her new film on Instagram"},
+    {"category": "entertainment", "text": "Singer releases music video ahead of the film's premiere"},
+    {"category": "politics", "text": "BJP and Congress leaders clash in Parliament ahead of Bihar election"},
+    {"category": "politics", "text": "Chief minister meets party leaders before the assembly polls"},
+    {"category": "science", "text": "NASA telescope captures image of a distant galaxy"},
+    {"category": "science", "text": "Scientists discover a new species of frog in the Amazon forest"},
+    {"category": "sports", "text": "India captain scores a century in the final Test match against Australia"},
+    {"category": "sports", "text": "Football club signs a new striker before the season starts"},
+    {"category": "technology", "text": "Google adds a new privacy feature to its Android app"},
+    {"category": "technology", "text": "Apple and Amazon report record sales of smart devices"},
+    {"category": "world", "text": "China and Iran sign a trade agreement in Beijing"},
+    {"category": "world", "text": "Earthquake in Japan kills 20 people, thousands leave their homes"}
+  ],
+  "needs_editor": [
+    "Scientists find a new Covid vaccine works in 90% of patients, says WHO",
+    "Actor marries cricket captain in a private wedding in Goa",
+    "Boil pasta for ten minutes, add garlic and serve hot",
+    "Sensex falls 500 points as bank shares drop"
+  ]
+}
