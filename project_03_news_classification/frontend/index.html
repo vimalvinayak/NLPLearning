@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div>
+      <h1>News Desk</h1>
+      <p class="muted">The model files each story in its section. When it is unsure, an editor decides.</p>
+    </div>
+    <button id="theme-btn" class="btn" type="button">Dark mode</button>
+  </header>
+
+  <nav class="tabs" aria-label="Pages">
+    <button class="tab" data-tab="new">New story</button>
+    <button class="tab" data-tab="feeds">Feeds</button>
+    <button class="tab" data-tab="review">Review <span class="count" id="count-review">0</span></button>
+    <button class="tab" data-tab="overview">Overview</button>
+  </nav>
+
+  <main>
+    <section id="new" class="panel">
+      <label for="story-text">Paste a headline or a full story</label>
+      <textarea id="story-text" rows="6" maxlength="5000"></textarea>
+      <div class="row">
+        <div class="row">
+          <span class="muted">Try:</span>
+          <button class="btn small" data-sample="cricket">Cricket match</button>
+          <button class="btn small" data-sample="vaccine">New vaccine</button>
+          <button class="btn small" data-sample="wedding">Player's wedding</button>
+          <button class="btn small" data-sample="pasta">Not news</button>
+        </div>
+        <button id="send-btn" class="btn primary" title="Ctrl+Enter">Classify story</button>
+      </div>
+      <div id="result" aria-live="polite"></div>
+    </section>
+
+    <section id="feeds" class="panel" hidden>
+      <div id="feed-chips" class="chips"></div>
+      <div id="feed-list"></div>
+    </section>
+
+    <section id="review" class="panel" hidden>
+      <p class="muted">The model was less than 70% sure about these stories. Choose the right section.</p>
+      <div id="review-list"></div>
+    </section>
+
+    <section id="overview" class="panel" hidden>
+      <h2>Stories per section</h2>
+      <div id="overview-bars"></div>
+      <h2>How a story is filed</h2>
+      <ul>
+        <li><b>70% sure or more:</b> published in its section automatically.</li>
+        <li><b>Less than 70% sure:</b> waits in Review until an editor decides.</li>
+        <li><b>Same story again:</b> saved only once, and the editor's decision stays.</li>
+        <li><b>Every editor decision</b> is kept as a labelled example for the next training.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
