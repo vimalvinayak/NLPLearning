@@ -14,3 +14,6 @@ requests==2.34.2
 # ---------- Testing ----------
 pytest==9.2.0
 httpx==0.29.0
+
+# ---------- Chapter 2: word embeddings ----------
+gensim==4.4.0
