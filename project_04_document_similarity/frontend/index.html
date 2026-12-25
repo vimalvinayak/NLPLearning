@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clause Finder</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Clause Finder</h1>
+    <p class="muted">Ask in your own words, or paste a clause. You get the closest clauses from our contracts.</p>
+
+    <form id="search-form">
+      <label for="question">Your question</label>
+      <textarea id="question" rows="3" maxlength="3000" placeholder="Type a question, or paste a whole clause"></textarea>
+      <button id="search-btn" type="submit">Find clauses</button>
+    </form>
+
+    <!-- Clicking one of these fills the box and searches -->
+    <div id="examples">
+      <span class="muted">Try:</span>
+      <button type="button" class="example">How much will the employee earn every year?</button>
+      <button type="button" class="example">Protection against fire, theft and accidents</button>
+      <button type="button" class="example">salaryy</button>
+      <button type="button" class="example">best pizza in town</button>
+    </div>
+
+    <!-- app.js puts the answer here -->
+    <section id="answer" aria-live="polite"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
