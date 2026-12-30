@@ -17,3 +17,4 @@ httpx==0.29.0
 
 # ---------- Chapter 2: word embeddings ----------
 gensim==4.4.0
+faiss-cpu==1.16.1

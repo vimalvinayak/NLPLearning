@@ -21,3 +21,4 @@ __pycache__/
 
 # Word vector models: big files, rebuilt by main.py
 **/models/*.kv
+**/models/*.faiss
