@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help Centre Search</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Help Centre</h1>
+    <p class="muted">Ask in your own words. Small spelling mistakes are fine.</p>
+
+    <form id="search-form">
+      <label for="question">What do you need help with?</label>
+      <input id="question" type="text" maxlength="300" autocomplete="off" placeholder="Type your question">
+
+      <div class="options">
+        <div>
+          <label for="category">Category</label>
+          <!-- app.js adds the real category names here -->
+          <select id="category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+        <div>
+          <label for="top-k">Results</label>
+          <select id="top-k">
+            <option>3</option>
+            <option selected>5</option>
+            <option>10</option>
+            <option>20</option>
+          </select>
+        </div>
+        <button id="search-btn" type="submit">Search</button>
+      </div>
+    </form>
+
+    <!-- Clicking one of these fills the box and searches -->
+    <div id="examples">
+      <span class="muted">Try:</span>
+      <button type="button" class="example">refnd status</button>
+      <button type="button" class="example">someone hacked my account</button>
+      <button type="button" class="example">SSO</button>
+      <button type="button" class="example">best pizza in town</button>
+    </div>
+
+    <!-- app.js puts the answer here -->
+    <section id="answer" aria-live="polite"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

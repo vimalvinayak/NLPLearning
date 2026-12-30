@@ -12,7 +12,7 @@ FastAPI service, web page and automated tests. Every finished project has its ow
 | 02 | [Email Spam Detection](project_02_email_spam/) | spaCy, TF-IDF, Logistic Regression, FastAPI, SQLite | Spam recall 0.99, precision 0.93 on 922 emails · 67 tests | Done |
 | 03 | [News Classification](project_03_news_classification/) | spaCy, TF-IDF, Linear SVM, FastAPI, SQLite | Macro F1 0.90 over 7 categories, 97% of auto-published stories correct · 47 tests | Done |
 | 04 | [Legal Clause Search (Document Similarity)](project_04_document_similarity/) | Word2Vec, FastText, cosine similarity, FastAPI | Precision@5 0.86 on 20,894 clauses, handles typos, says "no good match" · 35 tests | Done |
-| 05 | Semantic Search | Word embeddings | | Planned |
+| 05 | [Help Centre Search (Semantic Search)](project_05_semantic_search/) | TF-IDF + FastText hybrid search, spelling fix, FastAPI | Precision@5 0.84 on 50,000 articles, typos 0.40 -> 1.00 after the spelling fix · 52 tests | Done |
 | 06 | Product Recommendation Similarity | Word embeddings | | Planned |
 | 07 | Sentiment Classification | RNN / LSTM | | Planned |
 | 08 | Next Word Prediction | LSTM / GRU | | Planned |
