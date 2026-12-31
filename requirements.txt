@@ -17,3 +17,8 @@ httpx==0.29.0
 
 # ---------- Chapter 2: word embeddings ----------
 gensim==4.4.0
+faiss-cpu==1.16.1
+
+# ---------- Chapter 3: deep learning for NLP ----------
+tensorflow==2.22.0
+keras==3.16.0

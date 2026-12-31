@@ -19,5 +19,9 @@ __pycache__/
 
 *.db
 
-# Word vector models: big files, rebuilt by main.py
+# Trained model files: rebuilt by main.py (the .pkl files of projects 1-3 are already in git and stay there)
 **/models/*.kv
+**/models/*.faiss
+**/models/*.pkl
+**/models/*.keras
+**/models/*.json
