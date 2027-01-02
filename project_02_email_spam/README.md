@@ -7,6 +7,10 @@ a FastAPI service with a SQLite database, a web app and 67 automated tests, all 
 
 ![Demo: classify spam, phishing and work emails, review, report spam, overview, dark mode](demo.gif)
 
+## Architecture
+
+![Architecture: web page, API, SQLite database, predictor, saved model, training, tests](architecture.png)
+
 ## Summary
 
 | Item | Value |
@@ -31,7 +35,7 @@ a FastAPI service with a SQLite database, a web app and 67 automated tests, all 
 
 Every classified email is saved, so the shelves survive a server restart.
 
-## Architecture
+## How it works
 
 ```
 BUILD (offline: python main.py)
@@ -60,6 +64,7 @@ project_02_email_spam/
 ├── main.py                    # one command rebuilds everything: process -> train -> evaluate
 ├── pytest.ini                 # test settings: markers unit / model / api
 ├── demo.gif                   # the web app in action (shown above)
+├── architecture.png           # the architecture picture (shown above)
 ├── data/
 │   ├── raw/                   # original CSV (not committed)
 │   ├── processed/             # cleaned_emails.csv (generated, not committed)

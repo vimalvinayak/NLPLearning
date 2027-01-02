@@ -6,6 +6,10 @@ service, a web page and automated tests, all running locally.
 
 ![Demo: positive, negative and a low-confidence review flagged for manual check, plus empty-input validation](demo.gif)
 
+## Architecture
+
+![Architecture: web page, API, predictor, saved model, training, tests](architecture.png)
+
 ## Summary
 
 | Item | Value |
@@ -18,7 +22,7 @@ service, a web page and automated tests, all running locally.
 | Serving | FastAPI (`/predict`, `/health`) + HTML/CSS/JS page on the same server |
 | Tests | 19 pytest tests (cleaning, model, API) - all passing |
 
-## Architecture
+## How it works
 
 ```
 BUILD (offline, run once)
@@ -45,6 +49,7 @@ project_01_customer_feedback/
 ├── main.py                    # interactive CLI: type a review, get a prediction
 ├── pytest.ini                 # test settings (tests folder, import path)
 ├── demo.gif                   # the web page in action (shown above)
+├── architecture.png           # the architecture picture (shown above)
 ├── data/
 │   ├── raw/                   # original CSV (not committed)
 │   └── processed/             # cleaned_reviews.csv (generated)

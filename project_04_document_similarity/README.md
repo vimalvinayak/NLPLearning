@@ -5,6 +5,10 @@ If the question has nothing to do with the documents, it says **"No good match"*
 
 ![Demo: a question, a typo and an unrelated question](demo.gif)
 
+## Architecture
+
+![Architecture: web page, API, search engine, word vectors, training, tests](architecture.png)
+
 ## The project in one minute
 
 | Item | In short |

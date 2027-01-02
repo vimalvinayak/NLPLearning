@@ -5,6 +5,10 @@ A customer asks a question in their own words and gets the **best help articles 
 
 ![Demo: a question, a typo, a category filter and an unrelated question](demo.gif)
 
+## Architecture
+
+![Architecture: web page, API, search engine, keyword and meaning search, training, tests](architecture.png)
+
 ## The project in one minute
 
 | Item | In short |

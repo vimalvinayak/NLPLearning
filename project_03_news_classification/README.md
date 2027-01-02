@@ -7,6 +7,10 @@ a FastAPI service with a SQLite database, a web app and 47 automated tests, all 
 
 ![Demo: a clear story is published, an unclear one waits for the editor, then appears in its feed](demo.gif)
 
+## Architecture
+
+![Architecture: web page, API, SQLite database, predictor, saved model, training, tests](architecture.png)
+
 ## Summary
 
 | Item | Value |
@@ -29,7 +33,7 @@ a FastAPI service with a SQLite database, a web app and 47 automated tests, all 
 | **Review** | Stories the model was not sure about. The editor picks one of the model's best guesses, another section, or **Not news** |
 | **Overview** | Stories per section and how a story is filed |
 
-## Architecture
+## How it works
 
 ```
 BUILD (offline: python main.py)
@@ -57,6 +61,7 @@ project_03_news_classification/
 ├── main.py                    # one command rebuilds everything: process -> train -> evaluate
 ├── pytest.ini                 # test settings: markers unit / model / api
 ├── demo.gif                   # the web app in action (shown above)
+├── architecture.png           # the architecture picture (shown above)
 ├── data/
 │   ├── raw/                   # the 7 original CSV files (not committed)
 │   ├── processed/             # cleaned_news.csv (generated, not committed)

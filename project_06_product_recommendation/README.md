@@ -5,6 +5,10 @@ similarity score. The search joins **keyword search** and **meaning search**, an
 
 ![Demo: a typo is corrected, a product is clicked, then a brand search](demo.gif)
 
+## Architecture
+
+![Architecture: web page, API, recommender, keyword and meaning search with FAISS, training, tests](architecture.png)
+
 ## The project in one minute
 
 | Item | In short |
